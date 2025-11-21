@@ -1,0 +1,11 @@
+{
+  "name": "example",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Example full-stack GameLiftStreams client with web page and backend",
+  "main": "server.js",
+  "dependencies": {
+    "@aws-sdk/client-gameliftstreams": "^3.918.0",
+    "express": "^4.17.1"
+  }
+}
